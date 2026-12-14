@@ -1,0 +1,7 @@
+[package]
+name = "rime-design"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency sizing calculator for the Rime pulse-tube cryocooler"
+
+[dependencies]
