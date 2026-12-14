@@ -7,7 +7,7 @@ scratch, not purchased. The name means "frost" — the heat is carried away so t
 can settle in. First machine: **Rime-01**.
 
 > This is a research project of SharkRift. SharkRift is a for-profit organization;
-> this project is open source under BSD-3-Clause.
+> this project is open source under GPL-3.0.
 
 ---
 
@@ -126,4 +126,4 @@ Model numbering: Rime-01, Rime-02, ...
 
 ## License
 
-BSD-3-Clause. © SharkRift.
+GPL-3.0. © SharkRift.

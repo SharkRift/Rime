@@ -71,7 +71,7 @@ one removes it. The switch is the pair.
 
 - Organization: **SharkRift** (user is owner; Nutmeg is a member).
 - SharkRift is **for-profit**, but these research projects are **open source,
-  BSD-3-Clause**.
+  GPL-3.0**.
 - War-product variants are redesigned separately under the same principle —
   same physics, different product; open-source and controlled product lines stay
   legally separate.
