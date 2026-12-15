@@ -1,0 +1,10 @@
+Rime-01 5 g target — parametric parts mass report
+==================================================
+Cold finger shell (steel OD9 L40 wall0.3): 2.59 g
+Inertance tube (Al, wound 20 turns, 691 mm): 7.33 g
+Reservoir (Al 10.0 cm3 shell): 2.30 g
+TOTAL: 12.22 g   (target 5 g; gap 7.22 g)
+
+Sources: cold finger TIPC/CAS 2011; inertance/reservoir baseline CERN 2023.
+Levers applied: Al reservoir, 2x frequency (half inertance), 10 cm3 reservoir.
+Remaining gap needs integration (shared walls, annular cavity) — not modelled.

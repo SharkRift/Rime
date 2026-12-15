@@ -1,0 +1,3 @@
+out/*
+!out/.gitkeep
+!out/mass_report.txt
